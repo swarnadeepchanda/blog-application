@@ -1,0 +1,21 @@
+
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Introduction to React",
+      "content": "React is a JavaScript library used for building user interfaces. It allows developers to create reusable components and manage application state efficiently.",
+      "image": "",
+      "video": "",
+      "createdAt": "2026-11-24"
+    },
+    {
+      "id": "2",
+      "title": "Learning JavaScript",
+      "content": "JavaScript is a programming language used to make websites interactive and dynamic.",
+      "image": "",
+      "video": "",
+      "createdAt": "2026-11-24"
+    }
+  ]
+}
